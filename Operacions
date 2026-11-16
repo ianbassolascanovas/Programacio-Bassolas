@@ -5,10 +5,10 @@ print("OPERACIONS MATEMATIQUES")
 print("La suma dels dos numeros es: ", int(nom1) + int(nom2))
 print("La resta dels dos numeros es: ", int(nom1) - int(nom2))
 print("La multiplicacio dels dos numeros es: ", int(nom1) * int(nom2))
-print("La divisió dels dos numeros es: ", int(nom1) / int(nom2))
-print("La divisió entera es: ", int(nom1) // int(nom2))
-print("El modul és: ", int(nom1) % int(nom2))
-print("La potencia és: ", int(nom1) ** int(nom2))
+print("La divisio dels dos numeros es: ", int(nom1) / int(nom2))
+print("La divisio entera es: ", int(nom1) // int(nom2))
+print("El modul es: ", int(nom1) % int(nom2))
+print("La potencia es: ", int(nom1) ** int(nom2))
 
 #Intercanvi de variables
 
@@ -19,7 +19,7 @@ t2=input("Escriu un altre text: ")
 
 print("OPERACIONS AMB TEXTOS")
 print("El text concatenat es: ", t1 + " " + t2)
-print("La multiplicació del text es: ", t1 * 3)
+print("La multiplicacio del text es: ", t1 * 3)
 
 
 
