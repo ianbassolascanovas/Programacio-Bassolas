@@ -1,1 +1,70 @@
 import random
+
+colors = ["V", "B", "G", "E", "T", "L"]
+secret = []
+
+for i in range(4):
+    secret.append(random.choice(colors))
+
+print("Benvingut al Mastermind")
+print("Has d'endevinar 4 colors.")
+print("Colors: V, B, G, E, T, L")
+print("Tens 10 intents.")
+
+intents = 0
+guanyat = False
+
+while intents < 10 and guanyat == False:
+
+    correcte = False
+
+    while correcte == False:
+        jugada = input("Introdueix 4 colors: ").upper()
+
+        if len(jugada) != 4:
+            print("Has d'escriure 4 colors.")
+
+        else:
+            correcte = True
+
+            for color in jugada:
+                if color not in colors:
+                    correcte = False
+
+            if correcte == False:
+                print("Color incorrecte. Torna-ho a provar.")
+
+    negres = 0
+    blanques = 0
+
+    secret2 = []
+    jugada2 = []
+
+    for i in range(4):
+        if jugada[i] == secret[i]:
+            negres = negres + 1
+        else:
+            secret2.append(secret[i])
+            jugada2.append(jugada[i])
+
+    for color in jugada2:
+        if color in secret2:
+            blanques = blanques + 1
+            secret2.remove(color)
+
+    grises = 4 - negres - blanques
+
+    print("Pistes:", "o" * negres + "·" * blanques + "x" * grises)
+
+    intents = intents + 1
+
+    if negres == 4:
+        guanyat = True
+        print("Has guanyat! Felicitats!")
+
+    else:
+        print("Et queden", 10 - intents, "intents.")
+
+if guanyat == False:
+    print("Has perdut!")
+    print("El codi secret era:", "".join(secret))
