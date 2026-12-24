@@ -1,1 +1,8 @@
+secreta = ["R", "V", "B", "G"]
+jugades = [
+    ["R", "B", "V", "G"],
+    ["N", "V", "B", "R"],
+    ["R", "V", "B", "G"]
+]
 
+jugades[1][0] = "G" 
